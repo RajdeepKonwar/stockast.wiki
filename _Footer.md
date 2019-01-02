@@ -1,1 +1,1 @@
-Stockast: Stock Forecasting tool
+-- Stockast: Stock Forecasting tool --
